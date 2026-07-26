@@ -1,0 +1,6 @@
+__pycache__/
+ecdict.db
+ecdict.db-shm
+ecdict.db-wal
+mtran.log
+proxy.log
